@@ -1,0 +1,26 @@
+# 01
+"""nombre = int(input("Donne un nombre : "))
+if nombre % 2 == 0:
+    print("Pair")
+else:
+    print("Impair")
+# 03
+note = 16
+if note >= 10:
+    print("Admis")
+elif note >= 14:
+    print("Bien")"""
+# 04
+note = 16
+if note >= 14:
+    print("Bien")
+elif note >= 10:
+    print("Admis")
+else:
+    print("Non admis")
+"""#05
+note = 15
+if note >= 0 and note <= 20:
+    print("Note valide")    
+if note < 0 or note > 20:
+    print("Note invalide")    """
