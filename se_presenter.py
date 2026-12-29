@@ -1,0 +1,5 @@
+Prenom = input("donner votre prènom")
+Age = int(input("donner votre age"))
+print("Prénom :",Prenom)
+print("Age :",Age)
+print("Bonjour ",Prenom,"tu a ",Age," Ans") 
