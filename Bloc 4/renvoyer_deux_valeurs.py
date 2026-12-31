@@ -4,4 +4,5 @@ def calculation(a,b):
     return a+b,a-b
 print(calculation(4,5))
 print(calculation(5,33))
+print(calculation(3.2,3.55))
 print(calculation(12, 5))
